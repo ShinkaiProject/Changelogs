@@ -1,5 +1,25 @@
 # Shinkai Project Changelogs
 
+# December 14, 2026
+- Revamp UI ShinkaiWalls And Now Move to Jetpack Compose
+- Update AppDataBackup To Jetpack Compose
+- Now Add Supoort DT2S for Pixel Launcher
+- add SandBox And App Lock 
+- Revamp UI GameSpace and Mobe from Xml to Jetpack Compose
+- Add FPS Meter,DisplayVisualEnhanced,And Edit layout tiles GameSpace
+- Resize window sidebar and add more preset aspect ratio window Sidebar
+- Settings: Remove legacy spoofing options, PIF, and Keybox settings
+- Settings: Remove Hide developer status feature
+- Settings: Change kernel version preference to clickable and expandable
+- Settings: Add missing Mobile Network Security icon
+- Settings: Add Cloudflare, AdGuard, OpenDNS, CleanBrowsing, and Quad9 Private DNS options
+- Settings: Implement Spoofing Hub with Play Integrity Fix, TrickyStore, and Duck RKP
+- Settings: Add Default USB config, App downgrade, and PairIP block to Additional settings
+- UsbDefaultFragment: Allow configuring default USB mode without developer options
+- Spoofing: Sync ExpressiveDialogs, PixelProps mainline gate, and Spoofing screen state
+- resolve compose focus rings, scrollbars, resources and metrics compilation errors
+
+
 # October 05, 2026
 - fixing biometric bottomsheet insets
 - add back Hide ADB and developer setting enable status
