@@ -1,5 +1,13 @@
 # Shinkai Project Changelogs
 
+# December 21, 2026
+- Add flashlight and custom app double-press power actions
+- Add Disable Qs Tile in secure lock screen
+- Add Pocket Mode
+- Introduce Now Playing 
+- Re-evaluate monitoring on wake/unlock DT2S
+- Introduce New voice changer in GameSpace
+
 # December 14, 2026
 - Revamp UI ShinkaiWalls And Now Move to Jetpack Compose
 - Update AppDataBackup To Jetpack Compose
