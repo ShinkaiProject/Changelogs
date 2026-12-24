@@ -1,5 +1,23 @@
 # Shinkai Project Changelogs
 
+# December 24, 2026
+- Update Spoofing Hub
+- Fix Sidebar Switch resettings and make search menu work
+- switch floating rotate button to show rotation suggestion
+- Add disable signature (aka CorePatch) 
+- Add Option to battery stats
+- Add Quick Settings Menu
+- Import Compact Media Player and Switch Compact Position selector
+- import Volume Slider On QS And Show Ringer Button on QS 
+- Import Auto Brightness to Sliders 
+- Implement Show Data Usage
+- Always Spoof Google App for CTS Live Translate
+- Fix Downgrade App Option Not Work
+- Fix Stop Screen Record On GameSpace Not Work
+- Fix Tile Editor Drag Auto-Scroll not Work
+- Add Tile to Disable Heads-up Notification in-Game
+- Add Haptic Feedback to Compose Slider GameSpace
+
 # December 21, 2026
 - Add flashlight and custom app double-press power actions
 - Add Disable Qs Tile in secure lock screen
