@@ -1,40 +1,33 @@
 # Shinkai Project Changelogs
 
-# December 30, 2026 — Initial "heptakaideka-deuteros" (Android 17 QPR2)
-
-### Base & System
-- Initial release of **"heptakaideka-deuteros"** based on Android 17 QPR2 (`android-17.0.0_r2`)
-- Redesign **About phone** as **Firmware Information** with Shinkai Project branding and accurate device name readout
-- Rebrand remaining PixelOS strings across Settings, Updater, and Crowdin to **Shinkai Project**
-- Port **Additional Settings** (*System > Additional Settings*): Default USB configuration (moved out of Developer options), Allow app downgrade, Disable signature verification (CorePatch), Block PairIP license check, and Disable Flash SMS
-- Revert custom AppLock overrides to **native PixelOS Android 17 QPR2 App Lock** (*Security & privacy > App lock*) and drop standalone `AppLocker` package and duplicate Lock App UI inside `Sandbox`
-- Drop redundant Floating rotate button (natively included in QPR2) and clean up duplicate preference helpers & unused strings
-- Fix **Circle to Search** default availability persistence on first boot
-- Fix **Double-press power button → Custom app** launch behavior
-
-### SystemUI, Quick Settings & Display
-- Add **Blur Settings** (*Display > Blur*) with configurable **Blur intensity** slider (`0%–200%`), quick presets, and live wallpaper blur preview
-- Add **Expanded blur** toggle (*Display > Blur*, enabled by default) to live-toggle QPR2 expanded blur (volume panel, power menu, bottom sheets) vs QPR0 minimal blur
-- Add **Single tone Quick Settings** toggle (*Display > Quick settings*)
-- Add **Disable split QS** in landscape toggle (*Display > Quick settings*)
-- Add **Disable gesture pill** toggle (*System > Gestures*) to hide the navigation bar pill while keeping gestures and Circle to Search working
-- Fix **Quick Settings compact media player** (2-row artwork-tinted style) and **"Always show" brightness slider** on QPR2 Scene Container
-- Fix **duplicate brightness slider overlap** during QQS → QS expansion transition with smooth shared-element handoff
-
-### Spoofing Hub, Privacy & Sandbox
-- Port complete **Spoofing Hub** (Play Integrity Fix, TrickyStore, Duck RKP, PixelProps, GameProps, Google Photos unlimited, Netflix spoof) updated for Material 3 Expressive & QPR2
-- Port `bionic` & `frameworks/native` `custom_rom_hide`, `system/security` keystore2 certificate post-processor & software fallback, `system/core` init spoofing & GMS Pixel OTA block, `art` reflective Build override, `build/make` & `build/soong` release-keys/API-level spoofing, and `external/rust/crates/openssl` keystore2 linkage
-- Port **AxSandbox** isolation (GID, storage, app data, IME isolation, install-source spoofing) adapted for QPR2
-
-### Audio, Apps & Recovery
-- `frameworks/av` & `GameSpace`: Replace neural voice changer with **MiSound DSP preset parameters**, optimize DSP, and fix `audioserver` UBSan unsigned integer underflow crash in `VoiceChangerProcessor`
-- `frameworks/av`: Keep `MediaCodec` Surface generations in sync across all builds
-- `LMOFreeform`: Adapt `LMOFreeformDisplayAdapter` to Android 17 DisplayAdapter/DisplayControl APIs and use main looper for `LMOFreeformUIService` Handler
-- `PixelNowPlaying`: Switch to Shazam-only recognition, add screen-off/AOD auto-identify toggle, lockscreen position dialog, suppress duplicate GMS Now Playing tiles, and fix cleared history reappearing
-- `AppDataBackup`: Drop duplicate progress bar and disable pure AMOLED mode
-- `ShinkaiWalls`: Fix API endpoint, modularize Rust core, and polish M3 Expressive UI
-- `ParanoidSense`: Update package namespace and prebuilt blobs
-- `bootable/recovery`: Update Shinkai recovery & fastbootd logo images, improve UI padding/margins/card styling, and fix logo mode menu background & header gap
+# December 30, 2026
+- Initial version "heptakaideka-deuteros" based on Android 17 QPR2 (android-17.0.0_r2)
+- Redesign About phone as Firmware Information with Shinkai Project branding and proper device name display
+- Rebrand remaining PixelOS strings across Settings, Updater, and Crowdin to Shinkai Project
+- Add Blur Settings with configurable Blur Intensity slider (0%-200%), presets, and live wallpaper blur preview
+- Add Expanded blur toggle in Display > Blur to switch between QPR2 expanded blur and QPR0 blur style live
+- Add Single tone Quick Settings toggle in Display > Quick settings
+- Add Disable split QS in landscape toggle in Display > Quick settings
+- Add Disable gesture pill toggle in System > Gestures
+- Fix Quick Settings compact media player (2-row artwork-tinted) and Always show brightness slider on QPR2
+- Fix duplicate brightness slider overlap during QQS to QS expansion transition
+- Port Additional Settings (Default USB configuration, Allow app downgrade, Disable signature verification, Block PairIP license check, Disable Flash SMS)
+- Move Default USB configuration out of Developer options into Additional Settings
+- Revert custom AppLock overrides to native PixelOS App Lock and drop standalone AppLocker package and duplicate Lock App UI in Sandbox
+- Drop redundant Floating rotate button and clean up duplicate preference helpers and unused strings
+- Fix Circle to Search default availability persistence on clean flash
+- Fix double-press power button custom app launch action
+- Port full Spoofing Hub (Play Integrity Fix, TrickyStore, Duck RKP, PixelProps, GameProps, Google Photos unlimited, Netflix spoof) for QPR2
+- Port custom_rom_hide, keystore2 certificate post-processor with software fallback, init spoofing, GMS Pixel OTA block, and release-keys/API-level spoofing
+- Port AxSandbox isolation (GID, storage, app data, IME isolation, install-source spoofing) for QPR2
+- Replace neural voice changer with MiSound DSP preset parameters in AudioFlinger and GameSpace, and fix audioserver UBSan crash in VoiceChangerProcessor
+- Keep MediaCodec Surface generations in sync across all builds
+- Adapt LMOFreeform DisplayAdapter to Android 17 APIs and use main looper for LMOFreeformUIService Handler
+- Update PixelNowPlaying to Shazam-only recognition, add AOD/screen-off auto-identify toggle, lockscreen position dialog, suppress duplicate GMS Now Playing tiles, and fix cleared history reappearing
+- AppDataBackup: Drop duplicate progress bar and disable pure AMOLED mode
+- ShinkaiWalls: Fix API endpoint, modularize Rust core, and polish M3 Expressive UI
+- ParanoidSense: Rename package namespace and update prebuilt blobs
+- Recovery: Update Shinkai recovery and fastbootd logos, improve UI padding/margins/card styling, and fix logo mode menu background and header gap
 
 # December 24, 2026
 - Update Spoofing Hub
